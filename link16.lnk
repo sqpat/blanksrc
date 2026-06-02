@@ -1,0 +1,14 @@
+# sample.EXE Linker directive file
+
+option quiet
+option map
+
+debug all
+libpath %WATCOM%\lib286
+libpath %WATCOM%\lib286\dos
+format dos
+name sample
+
+ 
+file main.obj
+file sample.obj

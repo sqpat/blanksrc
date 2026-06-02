@@ -1,0 +1,294 @@
+Open Watcom Linker Version 2.0 beta Sep  3 2024 02:05:05 (32-bit)
+Copyright (c) 2002-2024 The Open Watcom Contributors. All Rights Reserved.
+Portions Copyright (c) 1985-2002 Sybase, Inc. All Rights Reserved.
+Created on:       26/06/01 23:10:15
+Executable Image: mult16.exe
+creating a DOS executable
+
+
+                        +------------+
+                        |   Groups   |
+                        +------------+
+
+Group                           Address              Size
+=====                           =======              ====
+
+DGROUP                          04bb:0000            00001040
+
+
+
+                        +--------------+
+                        |   Segments   |
+                        +--------------+
+
+Segment                Class          Group          Address         Size
+=======                =====          =====          =======         ====
+
+main_TEXT              CODE           AUTO           0000:0000       00000077
+SAMPLE_TEXT            CODE           AUTO           0000:0078       0000288e
+_TEXT                  CODE           AUTO           0000:2910       0000229c
+FAR_DATA               FAR_DATA       AUTO           04ba:000c       00000000
+_NULL                  BEGDATA        DGROUP         04bb:0000       00000020
+_AFTERNULL             BEGDATA        DGROUP         04bd:0000       00000002
+CONST                  DATA           DGROUP         04bd:0002       00000060
+CONST2                 DATA           DGROUP         04c3:0002       00000025
+_DATA                  DATA           DGROUP         04c6:0000       00000246
+XIB                    DATA           DGROUP         04ea:0006       00000000
+XI                     DATA           DGROUP         04ea:0006       00000018
+XIE                    DATA           DGROUP         04eb:000e       00000000
+YIB                    DATA           DGROUP         04eb:000e       00000000
+YI                     DATA           DGROUP         04eb:000e       0000000c
+YIE                    DATA           DGROUP         04ec:000a       00000000
+DATA                   DATA           DGROUP         04ec:000a       00000000
+_BSS                   BSS            DGROUP         04ec:000a       00000124
+STACK                  STACK          DGROUP         04ff:0000       00000c00
+
+
+                        +----------------+
+                        |   Memory Map   |
+                        +----------------+
+
+* = unreferenced symbol
++ = symbol only referenced locally
+
+Address        Symbol
+=======        ======
+
+Module: main.obj(C:\BLANKSRC\main.c)
+0000:0000+     dobench_
+0000:0046      main_
+04bb:00b0+     _funcs
+Module: sample.obj(sample.ASM)
+0000:28a6*     testlidt_
+0000:2077      pixelloop6_
+0000:1a2f      pixelloop5_
+0000:1698      pixelloop4_
+0000:10de      pixelloop3_
+0000:071a      pixelloop2_
+0000:03f2      pixelloop1_
+0000:0078      pixelloop0_
+0000:285d*     memtestwrite_
+0000:286d*     memtestread_
+0000:26bf*     benchfunction1_
+0000:2749*     benchfunction3_
+0000:26f0*     benchfunction2_
+0000:27d3*     benchfunction5_
+0000:277a*     benchfunction4_
+0000:2804*     benchfunction6_
+0000:287e*     memtestforever_write_
+0000:2891*     memtestforever_nop_
+0000:28a3*     memtestforever_loop_
+Module: C:\WATCOM2\lib286\dos\clibm.lib(clockdos.c)
+0000:297f      clock_
+Module: C:\WATCOM2\lib286\dos\clibm.lib(printf.c)
+0000:2998      printf_
+Module: C:\WATCOM2\lib286\dos\clibm.lib(exit.c)
+0000:29af+     __null_int23_exit_
+0000:29b0      exit_
+0000:29d0*     _exit_
+04bb:014c+     ___int23_exit
+04bb:0150+     ___FPE_handler_exit
+Module: C:\WATCOM2\lib286\dos\clibm.lib(cstart)
+04bb:0000*     __nullarea
+04bb:0154*     __ovlflag
+04bb:0155*     __intno
+04bb:0156*     __ovlvec
+0000:29de      _cstart_
+0000:2b8f      __exit_
+0000:2bac      __do_exit_with_msg_
+0000:2c8b      __GETDS
+Module: C:\WATCOM2\lib286\dos\clibm.lib(cmodel.asm)
+0000:2c96      _big_code_
+0000:2c96*     CodeModelMismatch
+Module: C:\WATCOM2\lib286\dos\clibm.lib(argcv.c)
+04bb:031e      __argc
+04bb:0320      __argv
+04bb:0322      ___argc
+04bb:0324      ___argv
+Module: C:\WATCOM2\lib286\dos\clibm.lib(i4m.asm)
+0000:2c96*     __I4M
+0000:2c96      __U4M
+Module: C:\WATCOM2\lib286\dos\clibm.lib(i4d.asm)
+0000:2cae*     __I4D
+0000:2cfd      __U4D
+Module: C:\WATCOM2\lib286\dos\clibm.lib(iob.c)
+04bb:015a      ___iob
+04bb:0326      ___OpenStreams
+04bb:0328      ___ClosedStreams
+Module: C:\WATCOM2\lib286\dos\clibm.lib(fprtf.c)
+0000:2d94      __fprtf_
+Module: C:\WATCOM2\lib286\dos\clibm.lib(initrtns.c)
+0000:2e61      __InitRtns
+0000:2e61*     __FInitRtns
+0000:2eb8      __FiniRtns
+0000:2eb8*     __FFiniRtns
+Module: C:\WATCOM2\lib286\dos\clibm.lib(xmsg.c)
+0000:2f16*     __exit_with_msg_
+0000:2f1b      __fatal_runtime_error_
+Module: C:\WATCOM2\lib286\dos\clibm.lib(cmain086.c)
+0000:2f35      __CMain
+Module: C:\WATCOM2\lib286\dos\clibm.lib(crwdata)
+04bb:0272      __curbrk
+04bb:027a      __STACKLOW
+04bb:027c      __STACKTOP
+04bb:027e      __cbyte
+04bb:0280      __child
+04bb:0282      __no87
+04bb:028f      ___FPE_handler
+04bb:0274      __psp
+04bb:0283      __get_ovl_stack
+04bb:0287      __restore_ovl_stack
+04bb:028b      __close_ovl_file
+04bb:0293      __LpCmdLine
+04bb:0297      __LpPgmName
+04bb:0276      __osmajor
+04bb:0277      __osminor
+04bb:0278      __osmode
+04bb:0279      __HShift
+Module: C:\WATCOM2\lib286\dos\clibm.lib(uselfn.c)
+04bb:029c      ___uselfn
+Module: C:\WATCOM2\lib286\dos\clibm.lib(dosseg)
+0000:2f4c      __DOSseg__
+Module: C:\WATCOM2\lib286\dos\clibm.lib(initargv.c)
+0000:30b4      __Init_Argv_
+0000:30eb      __Fini_Argv_
+Module: C:\WATCOM2\lib286\dos\clibm.lib(initfile.c)
+0000:3101      __InitFiles_
+Module: C:\WATCOM2\lib286\dos\clibm.lib(ioexit.c)
+0000:31e1*     fcloseall_
+0000:31e8      __full_io_exit_
+Module: C:\WATCOM2\lib286\dos\clibm.lib(fputc.c)
+0000:31f2      fputc_
+Module: C:\WATCOM2\lib286\dos\clibm.lib(ioalloc.c)
+0000:32a3      __ioalloc_
+Module: C:\WATCOM2\lib286\dos\clibm.lib(prtf.c)
+0000:3c67      __prtf_
+Module: C:\WATCOM2\lib286\dos\clibm.lib(flush.c)
+0000:3e70      __flush_
+Module: C:\WATCOM2\lib286\dos\clibm.lib(sgdef086)
+04bb:02f6      __Start_XI
+04bb:030e      __End_XI
+04bb:030e      __Start_YI
+04bb:031a      __End_YI
+Module: C:\WATCOM2\lib286\dos\clibm.lib(enterdb.c)
+0000:3f64      __EnterWVIDEO_
+04bb:029e+     __WD_Present
+Module: C:\WATCOM2\lib286\dos\clibm.lib(___argc.c)
+04bb:032c      ____Argv
+04bb:032e      ____Argc
+Module: C:\WATCOM2\lib286\dos\clibm.lib(nmalloc.c)
+0000:3f80      _nmalloc_
+0000:3f80      malloc_
+04bb:02a0      ___nheapbeg
+04bb:02a2      ___MiniHeapRover
+04bb:02a4      ___LargestSizeB4MiniHeapRover
+Module: C:\WATCOM2\lib286\dos\clibm.lib(histsplt.c)
+04bb:0330      ___historical_splitparms
+Module: C:\WATCOM2\lib286\dos\clibm.lib(nfree.c)
+0000:403f      _nfree_
+0000:403f      free_
+04bb:0332+     ___MiniHeapFreeRover
+Module: C:\WATCOM2\lib286\dos\clibm.lib(fclose.c)
+0000:4104+     __doclose_
+0000:419a      __shutdown_stream_
+0000:41ae*     fclose_
+04bb:0334+     ___RmTmpFileFn
+Module: C:\WATCOM2\lib286\dos\clibm.lib(freefp.c)
+0000:41d1      __freefp_
+0000:41f5      __purgefp_
+Module: C:\WATCOM2\lib286\dos\clibm.lib(errno.c)
+0000:420e      __get_errno_ptr_
+04bb:0338+     _errno
+Module: C:\WATCOM2\lib286\dos\clibm.lib(chktty.c)
+0000:4212      __chktty_
+Module: C:\WATCOM2\lib286\dos\clibm.lib(wctomb.c)
+0000:4239      wctomb_
+Module: C:\WATCOM2\lib286\dos\clibm.lib(itoa.c)
+0000:4256+     utoa_
+0000:429b      itoa_
+Module: C:\WATCOM2\lib286\dos\clibm.lib(noefgfmt.c)
+04bb:02a6      ___EFG_printf
+04bb:02aa*     ___EFG_scanf
+Module: C:\WATCOM2\lib286\dos\clibm.lib(lltoa.c)
+0000:42c6      ulltoa_
+0000:438a*     lltoa_
+Module: C:\WATCOM2\lib286\dos\clibm.lib(strupr.c)
+0000:43de      _strupr_
+Module: C:\WATCOM2\lib286\dos\clibm.lib(ltoa.c)
+0000:43fe      ultoa_
+0000:4451*     ltoa_
+Module: C:\WATCOM2\lib286\dos\clibm.lib(mbisdbcs.c)
+04bb:02ae      ___IsDBCS
+Module: C:\WATCOM2\lib286\dos\clibm.lib(mbislead.c)
+0000:4472*     _ismbblead_
+04bb:033a      ___MBCSIsTable
+Module: C:\WATCOM2\lib286\dos\clibm.lib(__lseek.c)
+0000:4489      __lseek_
+Module: C:\WATCOM2\lib286\dos\clibm.lib(qwrit.c)
+0000:44c3      __qwrite_
+Module: C:\WATCOM2\lib286\dos\clibm.lib(fsync.c)
+0000:4522      fsync_
+Module: C:\WATCOM2\lib286\dos\clibm.lib(mem.c)
+0000:4530      __MemAllocator
+0000:45f8      __MemFree
+Module: C:\WATCOM2\lib286\dos\clibm.lib(nmemneed.c)
+0000:4772      __nmemneed_
+Module: C:\WATCOM2\lib286\dos\clibm.lib(grownear.c)
+0000:47db+     __LastFree_
+0000:4843      __ExpandDGROUP_
+Module: C:\WATCOM2\lib286\dos\clibm.lib(_clse.c)
+0000:491b      __close_
+Module: C:\WATCOM2\lib286\dos\clibm.lib(isatt.c)
+0000:4951      isatty_
+Module: C:\WATCOM2\lib286\dos\clibm.lib(alphabet.c)
+04bb:0082      ___Alphabet
+Module: C:\WATCOM2\lib286\dos\clibm.lib(mbinit.c)
+0000:49ca      __mbinit_
+04bb:02b0+     ___MBCodePage
+Module: C:\WATCOM2\lib286\dos\clibm.lib(dosret.c)
+0000:4a35      __set_errno_dos_
+0000:4a99*     __set_errno_dos_reterr_
+Module: C:\WATCOM2\lib286\dos\clibm.lib(iomode.c)
+0000:4aa4      __GetIOMode_
+0000:4abb      __SetIOMode_nogrow_
+04bb:02c6+     ___NFiles
+04bb:02c8+     ___init_mode
+04bb:02f0+     ___io_mode
+Module: C:\WATCOM2\lib286\dos\clibm.lib(filedos.c)
+0000:4ad0*     _dos_close_
+0000:4ade      _dos_commit_
+Module: C:\WATCOM2\lib286\dos\clibm.lib(amblksiz.c)
+04bb:02f2      __amblksiz
+Module: C:\WATCOM2\lib286\dos\clibm.lib(heapen.c)
+0000:4aed*     _heapenable_
+04bb:02f4      ___heap_enabled
+Module: C:\WATCOM2\lib286\dos\clibm.lib(sbrk.c)
+0000:4af9      __brk_
+0000:4b4f*     sbrk_
+Module: C:\WATCOM2\lib286\dos\clibm.lib(getltdos.c)
+0000:4b55      dos_get_dbcs_lead_table_
+Module: C:\WATCOM2\lib286\dos\clibm.lib(getcpdos.c)
+0000:4b7e      dos_get_code_page_
+Module: C:\WATCOM2\lib286\dos\clibm.lib(doserrno.c)
+0000:4b8e      __get_doserrno_ptr_
+04bb:043c+     __doserrno
+Module: C:\WATCOM2\lib286\dos\clibm.lib(error086.asm)
+0000:4b92      __doserror_
+0000:4ba0*     __doserror1_
+
+
+                        +--------------------+
+                        |   Libraries Used   |
+                        +--------------------+
+
+C:\WATCOM2\lib286\dos\clibm.lib
+
+
+                        +-----------------------+
+                        |   Linker Statistics   |
+                        +-----------------------+
+
+Stack size:  0c00 (3072.)
+Memory size:  5bf0 (23536.)
+Entry point address: 0000:29de
+Link time: 00:00.09
